@@ -5,7 +5,7 @@ import 'package:shop/widgets/products_card.dart';
 
 class ProductCard extends StatefulWidget {
   final ProductList product;
-  const ProductCard({Key? key, required this.product}) : super(key: key);
+  const ProductCard({super.key, required this.product});
 
   @override
   State<ProductCard> createState() => _ProductCardState();

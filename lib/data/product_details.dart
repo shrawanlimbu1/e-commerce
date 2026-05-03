@@ -14,7 +14,7 @@ final List<Product> products = [
     price: '\$100',
     description:
         'Nike running shoes are designed for speed, comfort, and durability. With lightweight cushioning and a breathable fit, they help you run smoother, faster, and farther—every step feeling supported and energized',
-    imageUrl: 'assets/images/picture1.jpeg',
+    imageUrl: 'assets/images/pink.jpeg',
     oldPrice: '\$150',
   ),
 ];

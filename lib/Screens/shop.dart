@@ -3,7 +3,7 @@ import 'package:shop/data/products_details.dart';
 import 'package:shop/widgets/products_card.dart';
 
 class Shop extends StatefulWidget {
-  const Shop({Key? key}) : super(key: key);
+  const Shop({super.key});
 
   @override
   State<Shop> createState() => _HomeState();

@@ -3,7 +3,7 @@ import 'package:shop/data/product_details.dart';
 import 'package:shop/widgets/product_card.dart';
 
 class Home extends StatefulWidget {
-  const Home({Key? key}) : super(key: key);
+  const Home({super.key});
 
   @override
   State<Home> createState() => _HomeState();
@@ -90,7 +90,7 @@ Widget searchBox({String hintText = "Search products"}) {
               hintText: hintText,
               prefixIcon: const Icon(Icons.search),
               border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(40),
+                borderRadius: BorderRadius.circular(10),
               ),
               contentPadding: const EdgeInsets.symmetric(vertical: 0),
             ),
@@ -102,7 +102,7 @@ Widget searchBox({String hintText = "Search products"}) {
         Container(
           decoration: BoxDecoration(
             color: const Color.fromARGB(255, 241, 239, 239),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(5),
           ),
           child: IconButton(
             icon: const Icon(
